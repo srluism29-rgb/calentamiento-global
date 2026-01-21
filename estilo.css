@@ -23,10 +23,10 @@ body::after {
     background:
         repeating-linear-gradient(
             45deg,
-            rgba(46,125,50,0.08),
-            rgba(46,125,50,0.08) 10px,
-            rgba(255,255,255,0.08) 10px,
-            rgba(255,255,255,0.08) 20px
+            rgba(63, 119, 46, 0.486),
+            rgba(63, 119, 46, 0.486) 10px,
+            rgba(83, 75, 4, 0.151) 10px,
+            rgba(83, 75, 4, 0.212) 20px
         );
 }
 
@@ -72,7 +72,7 @@ header {
 }
 
 h2 {
-    color: #2e7d32;
+    color: #000000;
     margin-bottom: 15px;
 }
 
@@ -144,4 +144,78 @@ header .subtitulo {
     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
     text-decoration: underline;
     text-decoration-color: #333;
+}
+
+@media (max-width: 768px) {
+
+    .contenedor {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .texto {
+        width: 100%;
+    }
+
+    .imagen img {
+        max-width: 100%;
+    }
+
+    .imagenes-dobles {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .imagenes-dobles img {
+        max-width: 100%;
+    }
+    .titulo-autores {
+    text-align: center;
+    padding-right: 0;
+}
+
+.perfiles {
+    justify-content: center;
+}
+}
+
+/* ===== AUTORES ===== */
+.autores {
+    margin-top: 10px;
+}
+
+.titulo-autores {
+    text-align: right;
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 10px;
+    padding-right: 20px;
+    color: rgb(0, 0, 0);
+}
+
+.perfiles {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    padding-right: 20px;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 14px;
+    color: rgb(2, 1, 1);
+}
+
+.perfil img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.perfil span {
+    margin-top: 5px;
 }
